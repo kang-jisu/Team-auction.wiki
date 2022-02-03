@@ -1,0 +1,39 @@
+Welcome to the Team-auction wiki!
+
+
+마요 api 만들면서 배워볼 점
+
+
+- ControllerTest 시에
+데이터값 생성방법
+HashMap<String, Object>로 넣기
+jsonString="{}"형식으로 넣기
+Dto object를 objectMapper로 변경해서 넣기
+
+보낼때
+-PARAM
+-content
+
+차이점과, 실제프론트에서  쓰는 방식과의 대응점
+
+
+- RequestBody, requestparam, pathvariable 정리
+
+- errorcode사용 vs Excpetion 만드는거 
+
+web config webMvcConfigurer의 converter 
+formatter registry
+
+@Validated , valid,  validator -> subset, class, regex
+
+jsoninclude, jsonCreater
+
+requestparam이 enum일때 json오류, 생기는문제들
+
+Constraintviolation, methomatch..어쩌고 차이
+
+cascade, onetyomany, add할때 자식에도 값넣어주는것
+
+ transactional, modifying, query 
+
+ 
