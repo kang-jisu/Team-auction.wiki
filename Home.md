@@ -17,8 +17,9 @@ Dto object를 objectMapper로 변경해서 넣기
 차이점과, 실제프론트에서  쓰는 방식과의 대응점
 
 
-- RequestBody, requestparam, pathvariable 정리
+- RequestBody, requestparam, pathvariable 정리 , HttpMessageConverter
 https://bamdule.tistory.com/131
+https://yoojh9.github.io/%EC%8A%A4%ED%94%84%EB%A7%81%EB%B6%80%ED%8A%B8-HttpMessageConverter/
 
 - errorcode사용 vs Excpetion 만드는거 
 
