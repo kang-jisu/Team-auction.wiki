@@ -18,6 +18,7 @@ Dto object를 objectMapper로 변경해서 넣기
 
 
 - RequestBody, requestparam, pathvariable 정리
+https://bamdule.tistory.com/131
 
 - errorcode사용 vs Excpetion 만드는거 
 
